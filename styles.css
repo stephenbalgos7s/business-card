@@ -1,0 +1,110 @@
+/* Pangkalahatang Disenyo ng Page */
+body {
+    font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+    background: linear-gradient(135deg, #e0eafc 0%, #cfdef3 100%);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+}
+
+/* Ang Business Card Container */
+.card {
+    background: #ffffff;
+    padding: 35px;
+    border-radius: 24px;
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.08);
+    width: 380px; /* Nilakihan nang kaunti para magkasya ang malaking photo */
+    transition: transform 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+/* Header Flexbox para magkatabi ang larawan at text */
+.card-header {
+    display: flex;
+    align-items: center;
+    gap: 25px; /* Dagdag na espasyo sa pagitan ng photo at pangalan */
+    margin-bottom: 30px;
+    border-bottom: 1px solid #f0f0f0;
+    padding-bottom: 25px;
+}
+
+/* SAKTONG PAG-ADJUST NG LAKARAWAN (PARISUKAT AT MAKAPAL NA PUTING BORDER) */
+.profile-pic {
+    width: 150px !important;       /* Mas malaking sukat ng larawan */
+    height: 150px !important;      /* Mas malaking sukat ng larawan */
+    border-radius: 8px !important; /* May napakaliit na kanto para hindi masyadong matulis, pero mukhang parisukat pa rin */
+    object-fit: cover !important;  /* Saktong selyado ang mukha nang hindi pisa */
+    
+    /* ANG PINAKAPAL NA PUTING BORDER AT ANINO */
+    border: 6px solid #ffffff !important; 
+    box-shadow: 0px 8px 20px rgba(0, 0, 0, 0.15) !important; 
+    
+    flex-shrink: 0;
+}
+
+/* Pangalan at Trabaho */
+.info h1 {
+    font-size: 24px;
+    color: #1a1a1a;
+    margin: 0 0 6px 0;
+    font-weight: 700;
+    line-height: 1.2;
+}
+
+.role {
+    color: #6c33ff;
+    font-size: 15px;
+    font-weight: 600;
+    margin: 0 0 4px 0;
+}
+
+.company {
+    color: #7a7a7a;
+    font-size: 13px;
+    margin: 0;
+}
+
+/* Bahagi ng Contact Info */
+.contact-section h2 {
+    font-size: 11px;
+    text-transform: uppercase;
+    letter-spacing: 1.5px;
+    color: #9a9a9a;
+    margin-bottom: 15px;
+}
+
+.contact {
+    font-style: normal;
+    padding: 0;
+    margin: 0;
+}
+
+.contact ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.contact li {
+    display: flex;
+    align-items: center;
+    margin-bottom: 12px;
+    color: #4a4a4a;
+    font-size: 14px;
+}
+
+/* Disenyo para sa mga Links */
+.contact a {
+    color: #4a4a4a;
+    text-decoration: none;
+    transition: color 0.2s ease;
+}
+
+.contact a:hover {
+    color: #6c33ff;
+}
